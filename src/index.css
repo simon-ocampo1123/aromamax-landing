@@ -26,7 +26,6 @@ body {
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-/* Sombras botánicas difuminadas en las esquinas */
 .botanical::before,
 .botanical::after {
   content: "";

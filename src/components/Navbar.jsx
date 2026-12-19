@@ -33,12 +33,23 @@ export default function Navbar() {
             <a key={l.href} href={l.href} className="transition-colors hover:text-carbon">{l.label}</a>
           ))}
         </nav>
-        <a href={waLink()} target="_blank" rel="noreferrer"
-          className="hidden md:inline-flex items-center gap-2 rounded-lg bg-carbon px-4 py-2 text-sm font-semibold text-white transition hover:bg-carbon/85">
+        <a
+          href={waLink()}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Pedir aromatizadores AromaMax por WhatsApp"
+          className="hidden md:inline-flex items-center gap-2 rounded-lg bg-carbon px-4 py-2 text-sm font-semibold text-white transition hover:bg-carbon/85"
+        >
           <WhatsAppIcon size={18} /> Pedir por WhatsApp
         </a>
         <div className="flex items-center gap-4 md:hidden">
-          <a href={waLink()} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="text-sage">
+          <a
+            href={waLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contactar a AromaMax por WhatsApp"
+            className="text-sage"
+          >
             <WhatsAppIcon size={28} />
           </a>
           <button onClick={() => setOpen((o) => !o)} aria-label="Menú" aria-expanded={open}>

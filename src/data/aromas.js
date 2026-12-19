@@ -2,19 +2,19 @@ export const WHATSAPP_NUMBER = "573000000000";
 
 export const aromas = [
   {
-    id: "baby-talc", name: "Baby Talc", subtitle: "Talco de Bebé", sensory: "Suavidad de ropa recién lavada y piel limpia. Un aroma tierno que vuelve cada rincón un lugar de calma.", bg: "#E0F2FE", accent: "#0284C7",
+    id: "baby-talc", name: "Baby Talc", subtitle: "Talco de Bebé", sensory: "Suavidad de ropa recién lavada y piel limpia. Un aroma tierno que vuelve cada rincón un lugar de calma.", bg: "#E0F2FE", accent: "#0369A1",
     notes: ["Suave", "Limpio", "Reconfortante"], image: "/images/baby-talc.webp",
     description: "La suavidad del talco recién aplicado: un aroma limpio y tierno que abraza cada rincón de tu hogar y auto.",
     whatsappText: "Hola AromaMax, quiero pedir el aromatizador Baby Talc (70 ml).",
   },
   {
-    id: "yellow-strawberry", name: "Yellow Strawberry", subtitle: "Fresa Amarilla", sensory: "Dulzura luminosa que despierta la mañana. Llena el ambiente de energía alegre y frutal.", bg: "#FEF9C3", accent: "#CA8A04",
+    id: "yellow-strawberry", name: "Yellow Strawberry", subtitle: "Fresa Amarilla", sensory: "Dulzura luminosa que despierta la mañana. Llena el ambiente de energía alegre y frutal.", bg: "#FEF9C3", accent: "#854D0E",
     notes: ["Dulce", "Vibrante", "Energizante"], image: "/images/yellow-strawberry.webp",
     description: "Fresa amarilla dulce y luminosa que despierta tus sentidos y llena de energía cualquier espacio.",
     whatsappText: "Hola AromaMax, quiero pedir el aromatizador Yellow Strawberry (70 ml).",
   },
   {
-    id: "blue-flowers", name: "Blue Flowers", subtitle: "Flores Azules", sensory: "Aire puro con flores frescas, como una ventana abierta en primavera. Un ambiente limpio y ligero.", bg: "#DBEAFE", accent: "#2563EB",
+    id: "blue-flowers", name: "Blue Flowers", subtitle: "Flores Azules", sensory: "Aire puro con flores frescas, como una ventana abierta en primavera. Un ambiente limpio y ligero.", bg: "#DBEAFE", accent: "#1D4ED8",
     notes: ["Floral", "Brisa limpia", "Fresco"], image: "/images/blue-flowers.webp",
     description: "Una ráfaga de aire puro y flores frescas que revitaliza tu hogar y automóvil con un solo spray.",
     whatsappText: "Hola AromaMax, quiero pedir el aromatizador Blue Flowers (70 ml).",
@@ -33,4 +33,4 @@ export const aromas = [
   },
 ];
 
-export const DEFAULT_INDEX = 2; // Blue Flowers
+export const DEFAULT_INDEX = 2;

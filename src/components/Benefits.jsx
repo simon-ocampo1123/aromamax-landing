@@ -11,6 +11,7 @@ export default function Benefits() {
   const reduce = useReducedMotion();
   return (
     <section id="beneficios" className="scroll-mt-20 bg-white/60 py-20">
+      <h2 className="sr-only">Beneficios de los aromatizadores AromaMax</h2>
       <div className="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-3">
         {items.map(({ icon: Icon, title, text }, i) => (
           <motion.div key={title}

@@ -1,4 +1,3 @@
-// lucide-react no incluye el logo de WhatsApp: SVG propio de trazo fino.
 export default function WhatsAppIcon({ size = 20, className = "" }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"

@@ -7,7 +7,13 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-5 text-center md:flex-row md:justify-between md:text-left">
         <Logo light />
         <p className="text-sm">Aromatizadores premium de 70 ml • Hogar & Auto</p>
-        <a href={waLink()} target="_blank" rel="noreferrer" className="text-sm font-semibold text-gold hover:underline">
+        <a
+          href={waLink()}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Escribir a AromaMax por WhatsApp"
+          className="text-sm font-semibold text-gold hover:underline"
+        >
           Escríbenos por WhatsApp
         </a>
       </div>

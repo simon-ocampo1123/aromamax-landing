@@ -21,8 +21,8 @@ export default function AromaModal({ aroma, onClose }) {
   const closeRef = useRef(null);
   const spring = reduce ? { duration: 0 } : { type: "spring", stiffness: 260, damping: 28, mass: 0.8 };
 
-  // Escape, bloqueo de scroll y foco inicial
   useEffect(() => {
+    const previouslyFocused = document.activeElement;
     const onKey = (e) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
     const prev = document.body.style.overflow;
@@ -31,6 +31,7 @@ export default function AromaModal({ aroma, onClose }) {
     return () => {
       window.removeEventListener("keydown", onKey);
       document.body.style.overflow = prev;
+      if (previouslyFocused instanceof HTMLElement) previouslyFocused.focus();
     };
   }, [onClose]);
 
@@ -55,14 +56,19 @@ export default function AromaModal({ aroma, onClose }) {
           <X size={18} strokeWidth={1.8} />
         </button>
 
-        {/* Izquierda: color pastel + frasco */}
         <div className="flex h-64 items-center justify-center p-6 md:h-auto md:min-h-[34rem] md:p-10"
           style={{ backgroundColor: aroma.bg }}>
-          <img src={aroma.image} alt={`Aromatizador ${aroma.name} 70 ml`}
-            className="h-full w-full object-contain drop-shadow-xl" />
+          <img
+            src={aroma.image}
+            alt={`Aromatizador AromaMax ${aroma.name} de 70 ml para hogar y vehículo`}
+            width={1752}
+            height={2336}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-contain drop-shadow-xl"
+          />
         </div>
 
-        {/* Derecha: información */}
         <div className="flex flex-col md:max-h-[90vh] md:overflow-y-auto">
           <div className="flex-1 space-y-5 p-6 md:p-9">
             <span className="inline-block rounded-full px-4 py-1 text-xs font-bold tracking-wider"
@@ -100,10 +106,14 @@ export default function AromaModal({ aroma, onClose }) {
             </ul>
           </div>
 
-          {/* CTA siempre al alcance (sticky en móvil) */}
           <div className="sticky bottom-0 space-y-2 border-t border-black/5 bg-ice/95 p-4 backdrop-blur md:px-9 md:pb-8">
-            <a href={waLink(aroma.whatsappText)} target="_blank" rel="noreferrer"
-              className="flex w-full items-center justify-center gap-2 rounded-xl bg-sage px-6 py-3.5 font-semibold text-white shadow-md transition hover:brightness-110">
+            <a
+              href={waLink(aroma.whatsappText)}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Pedir aromatizador AromaMax ${aroma.name} de 70 ml por WhatsApp`}
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-sage px-6 py-3.5 font-semibold text-white shadow-md transition hover:brightness-110"
+            >
               <WhatsAppIcon size={20} /> Pedir por WhatsApp
             </a>
             <button onClick={onClose} className="w-full py-1.5 text-sm text-carbon/55 transition hover:text-carbon">
