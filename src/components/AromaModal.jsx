@@ -61,8 +61,8 @@ export default function AromaModal({ aroma, onClose }) {
           <img
             src={aroma.image}
             alt={`Aromatizador AromaMax ${aroma.name} de 70 ml para hogar y vehículo`}
-            width={1752}
-            height={2336}
+            width={720}
+            height={960}
             loading="lazy"
             decoding="async"
             className="h-full w-full object-contain drop-shadow-xl"

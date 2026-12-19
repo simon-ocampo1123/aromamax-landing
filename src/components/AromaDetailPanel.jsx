@@ -8,7 +8,7 @@ export default function AromaDetailPanel({ aroma }) {
 
   return (
     <div className="relative z-20 mx-auto mt-6 flex min-h-[19rem] w-full max-w-md flex-col items-center px-5 text-center opacity-100">
-      <AnimatePresence mode="wait">
+      <AnimatePresence mode="wait" initial={false}>
         <motion.div
           key={aroma.id}
           initial={{ opacity: 0, y }}

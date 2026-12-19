@@ -56,9 +56,9 @@ function Card({ aroma, index, rot, cfg, reduce, onSelect, onHoverStart, onHoverE
       <img
         src={aroma.image}
         alt={`Aromatizador AromaMax ${aroma.name} de 70 ml para hogar y vehículo`}
-        width={1752}
-        height={2336}
-        decoding="async"
+        width={720}
+        height={960}
+        decoding={index === DEFAULT_INDEX ? "sync" : "async"}
         fetchPriority={index === DEFAULT_INDEX ? "high" : "auto"}
         draggable={false}
         className="h-[84%] w-full object-contain p-2 drop-shadow-[0_10px_14px_rgba(17,24,39,0.28)] pointer-events-none"
@@ -147,10 +147,10 @@ export default function AromaRingCarousel() {
         aria-hidden
         animate={{ backgroundColor: aromas[active].bg }}
         transition={{ duration: reduce ? 0 : 0.8, ease: "easeInOut" }}
-        className="pointer-events-none absolute left-1/2 top-[-6%] z-0 h-[780px] w-[1100px] max-w-[170vw] -translate-x-1/2 opacity-90 blur-2xl"
+        className="pointer-events-none absolute left-1/2 top-[-6%] z-0 h-[780px] w-[1100px] max-w-[170vw] -translate-x-1/2 opacity-90"
         style={{
-          WebkitMaskImage: "radial-gradient(closest-side, #000 25%, transparent 100%)",
-          maskImage: "radial-gradient(closest-side, #000 25%, transparent 100%)",
+          WebkitMaskImage: "radial-gradient(closest-side, #000 0%, rgba(0,0,0,0.6) 35%, transparent 100%)",
+          maskImage: "radial-gradient(closest-side, #000 0%, rgba(0,0,0,0.6) 35%, transparent 100%)",
         }}
       />
 

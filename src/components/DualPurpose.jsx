@@ -31,8 +31,8 @@ export default function DualPurpose() {
               <img
                 src={image}
                 alt={alt}
-                width={1752}
-                height={2336}
+                width={720}
+                height={960}
                 loading="lazy"
                 decoding="async"
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
