@@ -154,7 +154,7 @@ export default function AromaRingCarousel() {
         }}
       />
 
-      <div className="relative z-10 overflow-x-hidden">
+      <div className="relative z-10 overflow-x-clip">
         <motion.div
           onPanStart={() => {
             clearTimeout(dragTimer.current);

@@ -2,7 +2,7 @@ import AromaRingCarousel from "./AromaRingCarousel";
 
 export default function Hero() {
   return (
-    <section id="inicio" className="botanical relative overflow-x-hidden pb-10 pt-8 md:pt-12">
+    <section id="inicio" className="botanical relative overflow-x-clip pb-10 pt-8 md:pt-12">
       <div className="relative z-10">
         <div className="mx-auto max-w-3xl px-5 text-center">
           <h1 className="font-serif text-5xl font-semibold leading-tight md:text-6xl">
