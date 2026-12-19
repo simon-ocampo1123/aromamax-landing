@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-ice: #f6f8f7;
+  --color-carbon: #111827;
+  --color-sage: #2d6a4f;
+  --color-gold: #d4af37;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--color-ice);
+  color: var(--color-carbon);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Sombras botánicas difuminadas en las esquinas */
+.botanical::before,
+.botanical::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  width: 380px; height: 380px;
+  background: radial-gradient(closest-side, rgba(45,106,79,.16), transparent 70%);
+  filter: blur(24px);
+  z-index: 0;
+}
+.botanical::before { top: -60px; right: -80px; }
+.botanical::after { bottom: 40px; left: -100px; }
